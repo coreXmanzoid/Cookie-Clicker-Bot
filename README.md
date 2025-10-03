@@ -90,7 +90,7 @@ cookie-clicker-bot/
 
 **Muhammad Hammad Ashraf**  
 Owner of [coreXmanzoid](https://coreXmanzoid.com)  
-Email: manzoid@gmail.com
+Email: coreXmanzoid@gmail.com
 
 ---
 
